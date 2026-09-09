@@ -1,4 +1,4 @@
-[#]: # this is a comment
+[//]: # this is a comment
 
 [home]: VINCE%E2%80%90NT-Documentation
 [all]: All-Users
