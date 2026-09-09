@@ -1,0 +1,279 @@
+# Suppliers 
+
+Suppliers (often called vendors, developers, maintainers, or manufacturers) are users who are notified about reports and need to investigate if and to what extent the reported vulnerabilities affect the Supplier’s products (Components). 
+
+### 1 Create an account 
+
+See All Users: [Create an account](#create-an-account) 
+
+### 2 Communicate outside of a Case 
+
+See All Users: [Communicate outside of a Case](#communicate-outside-of-a-case-1)
+
+### 3 Be added to a Supplier Group 
+
+Request Supplier Group membership from a Coordinator or a Supplier Group Administrator. 
+
+If a new user’s email address has been added to a Supplier Group, they will be added to the Supplier Group as soon as the new user signs up and logs in using the same email address. 
+
+After an existing user is added to a Supplier Group, the User will be able to see Group information under [My Group] in the left sidebar. 
+
+When you first log in, [Dashboard] is selected. You may see Groups you can [Request to join]. 
+
+### 4 Become a Supplier Group Administrator 
+
+By policy, the first User associated with a Supplier Group is given administrative privileges for the Group. Communicate externally or within VINCE-NT with a Coordinator to confirm your Supplier organization and email address. 
+
+### 5 Manage Supplier Group 
+
+Supplier Group Administrators can manage Group membership and Group settings. 
+
+#### 5.1 My Contacts
+
+1. Select [My Group] in the left sidebar. 
+
+2. If you are a member of multiple groups, select the group to manage from the [CHOOSE YOUR GROUP] drop-down. The [My Contacts] tab is shown by default. 
+
+3. Optionally, sort Users by clicking on column headers. 
+
+4. To grant administrative permissions, select the crown icon in the [PERMS] column. 
+
+5. To revoke administrative permissions, select the crown icon in the [ADMIN] column. 
+
+6. To add, edit, or remove Group members select [Manage] in the upper right corner 
+
+   1. [Add Contact]
+
+      1. Select [Manage], [Add Contact]
+
+      2. Enter an email address and optionally a Name and Phone Number 
+
+      3. Select [Submit] 
+
+      4. An invitation message will be sent to the specified email address 
+
+   2. [Edit Contact] 
+
+      1. Select a Contact 
+
+      2. Select [Manage], [Edit Contact] 
+
+      3. Make changes 
+
+      4. Select [Submit] 
+
+   3. [Remove Contact]
+
+      1. Select a contact 
+
+      2. Select [Manage], [Remove Contact] 
+
+      3. To confirm removal select [Delete] in the confirmation dialog 
+
+#### 5.2 Contact Information 
+
+1. Select the [Contact Information] tab 
+
+2. Modify [Organization Contact Information] 
+
+3. Note that [SUPPORT EMAIL ADDRESS] entries are used for Group notifications and cannot be used for user accounts. 
+
+#### 5.3 Permissions 
+
+1. Select the [Permissions] tab 
+
+2. By default [Group Case Permissions] are set to [All verified users have read/write access to all cases]  
+
+3. To manage permissions on a per-case basis, select [Select individual access permissions per user] 
+
+   1. Supplier Group Administrators have full permissions to all Cases. 
+
+   2. Select [View Cases] for a User. 
+
+   3. For each Case, select [READ], [READ/WRITE], or [NO ACCESS]. 
+
+#### 5.4 Unverified Users 
+
+1. Select the [Unverified Users] tab. 
+
+2. [Verify] or [Remove] users that are requesting access to your Group. 
+
+#### 5.5 API 
+
+1. Select the [API] tab 
+
+2. Select [Add API Key] to add Group API Keys 
+
+   1. Copy the API key. You can select the API key to copy it. 
+
+   2. You will not be able to access the API key after generating it. 
+
+3. In the [ACTION] column select the appropriate icons to [Remove API Key] or [Refresh API Key] 
+
+### Be notified of new Cases 
+
+An email message will be sent to the address associated with your account. You will also be notified via the bell icon in the top right corner of most screens. 
+
+### Navigate to a Case 
+
+See All Users: [Navigate to a Case](#navigate-to-a-case). 
+
+Suppliers can also navigate to a Case from [Components] 
+
+1. Select [Components] in left sidebar 
+
+2. Select a Component 
+
+3. On the Component Detail screen, select the [Cases] tab 
+
+### Access case attachments 
+
+Case attachments are in the [Case Artifacts] section of a case, on the right side of a case screen. 
+
+### Add (upload) file attachment to Case 
+
+See All Users: [Add (upload) file attachment to Case](#add-upload-file-attachment-to-case) 
+
+### Remove file attachment from Case
+
+See All Users: [Remove file attachment from Case](#remove-file-attachment-from-case) 
+
+### Communicate in a Case
+
+See All Users: [Communicate in a Case](#communicate-in-a-case-1). 
+
+### Manage Components 
+
+Components are arbitrary units of software such as products, projects, packages, operating systems, libraries, repositories. A Supplier Group Administrator you can manage Components. 
+
+#### Manage Components 
+
+1. Navigate to [Components] the left side bar 
+
+2. On the [Components List] screen, select [Manage Components] 
+
+#### Add Component 
+
+1. Select [Add Component] 
+
+2. In the [Add Component Status] popup, enter component information 
+
+3. Click the blue [Submit] button on the bottom right of the window to save the new Component and its Status 
+
+#### Remove Component  
+
+1. On the [Components List] screen, select a component check box you would like to remove 
+
+2. In the [Manage Components] drop down, select [Remove Component] 
+
+3. A [Confirm this action] pop-up will appear, asking if you are sure you would like to remove the following components. 
+
+4. Select [Delete] once you confirm the proposed deletion. 
+
+#### Upload SBOM (SPDX)  
+
+1. In the [Manage Components] drop down, select [Upload SBOM (SPDX)] 
+
+2. A [Upload SBOM file (SPDX format) to load components] pop-up will appear, allowing you to browse and select a SBOM file. 
+
+3. Click [Submit], and the SBOM components will be imported.
+
+### Become aware of a draft Advisory 
+
+You can access a draft Advisory after a Coordinator has shared it. 
+
+Option 1: 
+
+1. Select [Dashboard] in the left sidebar 
+
+2. Review [Recent Activity] in the upper right 
+
+Option 2: 
+
+1. Navigate to a Case 
+
+2. In [Case Details], [ADVISORY], select [DRAFT] or the download icon 
+
+### Review advisory (CSAF) content 
+
+1. Navigate to a Case 
+
+2. In [Case Details], [ADVISORY], select [DRAFT] or the download icon 
+
+3. To ask questions or provide feedback, [Communicate in a Case Thread](bookmark://_Read__and) 
+
+### Review CVE Record content 
+
+You can access draft CVE Record content after a Coordinator has shared it. 
+
+1. Navigate to a Case.
+
+2. Select the [Vulnerabilities] tab.
+
+3. Select a Vulnerability and twist open the content.
+
+### Provide Status information 
+
+Note that a Coordinator must approve new or changed Status information before it will appear in an Advisory (including CVE Records and CSAF). 
+
+#### Add Status
+
+NOTE: At least one vulnerability must exist in order to add status to a Case.
+
+NOTE: All supplier-provided status information must be approved by a Coordinator. Once a status update is approved, you will see a green message stating that [Status has been approved by a coordinator].
+
+1. Navigate to the Case.
+
+2. Select the [Status Required] tab.
+
+3. Select [Add Status].
+
+4. Enter a Component name; be precise.
+
+5. Check the box next to one or more vulnerabilities in the case. All selected vulnerabilities will have the following status information associated with them.
+
+   1. If a status already exists for the selected vulnerability, you will be alerted and prompted to Overwrite the existing status or Cancel your input. To update a status, select [Overwrite].
+
+6. Select a Default Status.
+
+7. Select a Status type; either 'Not Affected,' 'Affected,' 'Fixed,' 'Under Investigation,' or 'Unknown.'
+
+8. Enter a Version or Version Range.
+
+   1. Version Range should begin with the earliest known affected version of the Component.
+
+   2. Select [<] or [<=].
+
+   3. End Version Range should either be the last known affected version or the first known fixed version of the Component. If the End Version Range is NOT affected, use the exclusive [<]. If the End Version Range IS affected, use the inclusive [<=].
+
+9. Select the [Remediation Category] drop-down. Select a Remediation Category.
+
+10. Enter a relevant URL (release notes, security advisory, commit containing fix, etc.) with remediation details.
+
+11. Enter some information in the [Remediation Details] field. Usually "Fixed in version X" is acceptable.
+
+12. Enter a [Date of Remediation].
+
+13. Enter an [Optional Statement/Comment] if desired.
+
+14. Select [Share] or [Don't Share].
+
+15. Select [Submit].
+
+#### Edit existing Status 
+
+1. Navigate to the Case.
+
+2. Select [Status] tab.
+
+3. Twist open existing status row you wish to edit.
+
+   1. Select the [Edit Status] pencil icon.
+
+4. Make desired changes to the Status information.
+
+5. Select [Submit].
+
+### Provide a Vendor Statement 
+
+In SEI VINCE, Suppliers (Vendors) can provide a Vendor Statement. In VINCE-NT, Suppliers can manage their Components and provide Status information, including Remediation Category, URL, and Remediation Details.
