@@ -4,7 +4,7 @@ Suppliers (often called vendors, developers, maintainers, or manufacturers) are 
 
 ### 1 Create an account 
 
-See All Users: [Create an account](#create-an-account) 
+See All Users: [Register a new account](All-Users#3-register-a-new-account)
 
 ### 2 Communicate outside of a Case 
 
