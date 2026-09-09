@@ -2,7 +2,7 @@
 
 Suppliers (often called vendors, developers, maintainers, or manufacturers) are users who are notified about reports and need to investigate if and to what extent the reported vulnerabilities affect the Supplier’s products (Components). 
 
-### 1 Create an account 
+### 1 Register a new account 
 
 See All Users: [Register a new account](All-Users#3-register-a-new-account)
 
