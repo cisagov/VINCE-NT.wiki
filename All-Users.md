@@ -170,7 +170,7 @@ After creating an account you can log in to VINCE-NT.
 
 1. On the VINCE-NT log out screen, select [Log out of the authentication provider.].
 
-   1. Alternatively, visit https://url
+   1. Alternatively, visit [https://login.access.cisa.gov/](https://login.access.cisa.gov/)
 
 5. In the CISA ICAM screen, select your name and [CISA ICAM Login] in the upper right corner.
 
@@ -228,21 +228,21 @@ For issues related to loggin in, including multi-factor security methods:
 
 1. Visit a CISA GitHub repository, review open issues and discussions, open a new issue or discussion.
 
-2. Send mail to [cvd@].
+2. Send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
 #### 9.3 Report a Security Vulnerability in VINCE-NT
 
 1. Report the vulnerability within VINCE-NT.
 
-2. Report the vulnerability using GitHub private security report?
+2. Report the vulnerability using the private vulnerability reporting feature on GitHub.
 
-3. Send mail to the [CISA CVD](cvd@cisa.dhs.gov) team.
+3. Send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
 #### 9.4 Report a Code of Conduct Issue
 
-1. Send mail to the [CISA CVD](cvd@cisa.dhs.gov) team.
+1. Send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
-2. If the issue involves the CISA CVD team, send mail elsewhere.
+2. If the issue involves the CISA CVD team, send mail to [central@cisa.dhs.gov](mailto:central@cisa.dhs.gov).
 
 ### 10 Manage my Account
 
