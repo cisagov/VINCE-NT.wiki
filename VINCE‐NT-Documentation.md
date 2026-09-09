@@ -22,3 +22,5 @@ This documentation is organized primarily on user roles in VINCE-NT.
  * Observers are users with read-only access to specific cases.
 
  * Participant is a generic term for any user (or group) who has access to a case. A case will often have three participants: Coordinator, Reporter, and Supplier.
+
+ * [Coordinators](https://certcc.github.io/CERT-Guide-to-CVD/topics/roles/coordinator/) are CISA staff and partners who triage, analyze, and manage vulnerability reports and cases. Coordinators draft and publish advisories (such as [ICSAs](https://www.cisa.gov/news-events/ics-advisories)) and operate a [CSAF trusted provider](https://github.com/cisagov/CSAF). Coordinators also operate multiple CVE CNAs to assign CVE IDs and publish CVE Records.
