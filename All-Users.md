@@ -28,7 +28,7 @@ Create an account through the CISA Registration Portal (which uses Okta as the a
 
 3. Do not enter a [Username], do not select [Next], do not select [Sign in with PIV / CAC card].
 
-4. Select [[New user registration](../assets/new_user_registration.png "New user registration")] at the bottom of the screen. You may need to scroll down.
+4. Select [[New user registration](assets/new_user_registration.png "New user registration")] at the bottom of the screen. You may need to scroll down.
 
 5. If you are notified about the Privacy Policy, select [I Agree].
 
