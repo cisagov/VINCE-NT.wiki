@@ -2,15 +2,15 @@
 
 This section describes general tasks for all users.
 
-### 1 Terms and Conditions
+### 1. Terms and Conditions
 
 Use of VINCE-NT is subject to [Terms and Conditions](../Terms-and-Conditions). Your authentication provider may enforce additional Terms of Use.
 
-### 2 Access VINCE-NT 
+### 2. Access VINCE-NT 
 
 To access VINCE-NT visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
-### 3 Register a new account
+### 3. Register a new account
 	
 It is possible to submit a vulnerability report without creating an account or logging in. To submit a report as a registered user or for all other purposes, you will need to create an account. There are two options to create an account.
 
@@ -128,7 +128,7 @@ If you are a U.S. government employee or partner with a CAC or PIV card:
 
 16. [Dashboard] is selected. You may see one or more Groups you can [Request to join].
 
-### 4 Log in to VINCE-NT
+### 4. Log in to VINCE-NT
 
 After creating an account you can log in to VINCE-NT.
 
@@ -156,7 +156,7 @@ After creating an account you can log in to VINCE-NT.
 
 5. You should now be logged in to VINCE-NT.
 
-### 5 Log out of VINCE-NT
+### 5. Log out of VINCE-NT
 
 1. Select your profile icon in the upper right corner.
 
@@ -166,7 +166,7 @@ After creating an account you can log in to VINCE-NT.
 
    1. If you log in to VINCE-NT while your authentication provider session is still valid, you will not need to provide credentials.
 
-### 6 Log out of authentication provider (CISA ICAM, Okta)
+### 6. Log out of authentication provider (CISA ICAM, Okta)
 
 1. On the VINCE-NT log out screen, select [Log out of the authentication provider.].
 
@@ -178,33 +178,35 @@ After creating an account you can log in to VINCE-NT.
 
 7. You will be returned to the CISA ICAM login screen. If you authenticate again from this screen, you will be taken to the CISA ICAM screen. You should see a VINCE-NT App icon, select this to return to the VINCE-NT login screen. Select [Log in or sign up] and you will be automatically logged in to VINCE-NT.
 
-### 7 Reset password (for self-service only) 
+### 7. Reset password (for self-service only) 
 
-1. Click [Log in or sign up].
+1. Visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
-2. Enter your email address and select [Next].
+2. Click [Log in or sign up].
 
-3. If prompted with the password screen, proceed to step 4.
+3. Enter your email address and select [Next].
+
+4. If prompted with the password screen, proceed to step 4.
 
    1. If prompted with a non-password authentication option, select [Verify with something else] then select [Password]
 
-4. Select [Forgot Password?].
+5. Select [Forgot Password?].
 
-5. Select [Send me an email].
+6. Select [Send me an email].
 
    1. A reset email will be sent to your email address.
 
-6. Select the [Reset Password] button in the password reset email.
+7. Select the [Reset Password] button in the password reset email.
 
    1. If you have Okta set up as a form of authentication, you may also use the code provided in the email instead.
 
-7. Enter and re-enter a new password and confirm it.
+8. Enter and re-enter a new password and confirm it.
 
-8. Select [Reset Password]. You may be logged in directly after this step.
+9. Select [Reset Password]. You may be logged in directly after this step.
 
-9. If not logged in already, select [Login] or return to the original login window and enter your new credentials.
+10. If not logged in already, select [Login] or return to the original login window and enter your new credentials.
 
-### 8 Reset MFA (for self-service only)
+### 8. Reset MFA (for self-service only)
 
 1. Visit CISA ICAM.
 
@@ -214,7 +216,7 @@ After creating an account you can log in to VINCE-NT.
 
 4. Edit, Set up, or Remove authentication methods as desired.
 
-### 9 Get Help
+### 9. Get Help
 
 #### 9.1 Logging In
 
@@ -226,9 +228,9 @@ For issues related to loggin in, including multi-factor security methods:
 
 #### 9.2 Report a Bug or Request a Feature
 
-1. Visit a CISA GitHub repository, review open issues and discussions, open a new issue or discussion.
+1. Visit the CISA VINCE-NT GitHub repository and review existing [issues](https://github.com/cisagov/VINCE-NT/issues). If you do not find a relevant existing issue, file a new issue.
 
-2. Send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
+2. Alternatively, send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
 #### 9.3 Report a Security Vulnerability in VINCE-NT
 
@@ -244,7 +246,7 @@ For issues related to loggin in, including multi-factor security methods:
 
 2. If the issue involves the CISA CVD team, send mail to [central@cisa.dhs.gov](mailto:central@cisa.dhs.gov).
 
-### 10 Manage my Account
+### 10. Manage Your Account
 
 1. Select the user icon in the upper right corner of most screens.
 
