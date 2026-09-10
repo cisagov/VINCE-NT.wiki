@@ -1,4 +1,6 @@
-### 11 Navigate to a Case 
+Vulnerability reports in VINCE-NT are called Cases. A Case can include multiple vulnerabilities.
+
+## 1. Navigate to a Case 
 
 There are multiple ways to find a Case. 
 
@@ -13,7 +15,7 @@ There are multiple ways to find a Case.
 If you can't find a Case you expected to, you may need to be added to the Case. Contact the person who invited you to access a Case or see All Users: Read and send messages not associated with a Case. 
 
 
-### 12 Communicate in a Case 
+### 2. Communicate in a Case 
 
 Most communications take place in Case Threads. All Case Participants are members of the Official Case Thread. Coordinators can create additional Threads with other sets of Case Participants. 
 
