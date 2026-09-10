@@ -57,7 +57,7 @@ When drafting Messages, you can @mention Case Participants.
 
 4. Fill out an appropriate subject line, then select [Submit].
 
-## 3 Communicate outside of a Case
+## 3. Communicate outside of a Case
 
 In addition to communicating in a Case, VINCE-NT users can send and receive Messages to the Coordination Team. 
 
@@ -89,7 +89,7 @@ In addition to communicating in a Case, VINCE-NT users can send and receive Mess
 
 4. Select [Send].
 
-## 14 Add (upload) file attachment to Case
+## 4. Add (upload) file attachment to Case
 
 1. Navigate to a Case 
 
@@ -102,7 +102,7 @@ In addition to communicating in a Case, VINCE-NT users can send and receive Mess
 Note: The file attachment is immediately available to all Case participants
 
 
-## 15 Remove file attachment from Case 
+## 5. Remove file attachment from Case 
 
 1. In the [Case Files] section, select the [three dots].
 
