@@ -208,13 +208,15 @@ After creating an account you can log in to VINCE-NT.
 
 ### 8. Reset MFA (for self-service only)
 
-1. Visit CISA ICAM.
+1. Visit [https://login.access.cisa.gov/](https://login.access.cisa.gov/).
 
-2. Select the dropdown under your profile name in the top right, select [Account settings].
+2. If necessary, log in.
 
-3. Scroll down to Security Methods
+3. Select the dropdown under your profile name in the top right, select [Account settings].
 
-4. Edit, Set up, or Remove authentication methods as desired.
+4. Scroll down to Security Methods
+
+5. Edit, Set up, or Remove authentication methods as desired.
 
 ### 9. Get Help
 
