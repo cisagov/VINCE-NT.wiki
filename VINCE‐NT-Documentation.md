@@ -10,7 +10,7 @@ This documentation is organized primarily around user roles in VINCE-NT.
 
  * [Suppliers](Suppliers) (and Supplier organizations or groups) are users who receive vulnerability reports. Suppliers are often called [vendors](https://certcc.github.io/CERT-Guide-to-CVD/topics/roles/vendor/), developers, maintainers, or providers.
 
- * Observers are users with read-only access to specific sases.
+ * Observers are users with read-only access to specific cases.
 
  * Participants are any user (or group) who has access to a case. A case will often have three participants: Coordinator, Reporter, and Supplier. Some cases have more Participants, often [multiple Suppliers](https://certcc.github.io/CERT-Guide-to-CVD/howto/coordination/mpcvd/).
 
