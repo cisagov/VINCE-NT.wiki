@@ -2,6 +2,7 @@
 [home]: VINCE%E2%80%90NT-Documentation
 [faq]: Frequently-Asked-Questions
 [all]: All-Users
+[case-management]: Case-Management
 [reporters]: Reporters
 [suppliers]: Suppliers
 
@@ -9,5 +10,6 @@
 * [Home][home]
 * [FAQ][faq]
 * [All Users][all]
+  * [Case Management][case-management]
 * [Reporters][reporters]
 * [Suppliers][suppliers]
