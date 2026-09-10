@@ -18,7 +18,7 @@ Your VINCE-NT identity (if logged in) and any information you provide will be sh
 
 4. Select [Submit].
 
-### View Reports
+## 2. View Reports
 
 When you first submit a Report, a provisional Case is created in Pending status. To see your Reports, including those in Pending status:  
 
@@ -26,24 +26,24 @@ When you first submit a Report, a provisional Case is created in Pending status.
 
 2. If a Report has been made into an active Case, the [CASE#] title is linked to the Case.  
 
-### Navigate to a Case 
+## 3. Navigate to a Case 
 
 After a Coordinator marks the Report as Active, the Report is turned into a Case. After a Report (Case) has been marked Active, you can see the new Case. 
 
 See [All Users: Navigate to a Case](#navigate-to-a-case) 
 
-### Add (upload) file attachment to Case 
+## 4. Add (upload) file attachment to Case 
 
 See All Users: [Add (upload) file attachment to Case](#add-upload-file-attachment-to-case) 
 
-### Remove file attachment from Case 
+## 5. Remove file attachment from Case 
 
 See All Users: [Remove file attachment from Case](#remove-file-attachment-from-case) 
 
-### Communicate outside of a Case 
+## 6. Communicate outside of a Case 
 
 See All Users: [Communicate outside of a Case](#communicate-outside-of-a-case-1) 
 
-### Communicate in a Case 
+## 7. Communicate in a Case 
 
 See All Users: [Communicate in a Case](#communicate-in-a-case-1)
