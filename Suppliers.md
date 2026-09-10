@@ -68,7 +68,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
       3. To confirm removal select [Delete] in the confirmation dialog 
 
-#### 5.2 Contact Information 
+### 5.2 Contact Information 
 
 1. Select the [Contact Information] tab 
 
@@ -76,7 +76,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 3. Note that [SUPPORT EMAIL ADDRESS] entries are used for Group notifications and cannot be used for user accounts. 
 
-#### 5.3 Permissions 
+### 5.3 Permissions 
 
 1. Select the [Permissions] tab 
 
@@ -90,13 +90,13 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
    3. For each Case, select [READ], [READ/WRITE], or [NO ACCESS]. 
 
-#### 5.4 Unverified Users 
+### 5.4 Unverified Users 
 
 1. Select the [Unverified Users] tab. 
 
 2. [Verify] or [Remove] users that are requesting access to your Group. 
 
-#### 5.5 API 
+### 5.5 API 
 
 1. Select the [API] tab 
 
@@ -108,7 +108,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 3. In the [ACTION] column select the appropriate icons to [Remove API Key] or [Refresh API Key] 
 
-### Be notified of new Cases 
+### 5.6 Be notified of new Cases 
 
 An email message will be sent to the address associated with your account. You will also be notified via the bell icon in the top right corner of most screens. 
 
