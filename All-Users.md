@@ -1,16 +1,14 @@
-## General
+This page documents general tasks for all users, primarily account creation and management.
 
-This section describes general tasks for all users.
-
-### 1. Terms and Conditions
+## 1. Terms and Conditions
 
 Use of VINCE-NT is subject to [Terms and Conditions](Terms-and-Conditions). Your authentication provider may enforce additional Terms of Use.
 
-### 2. Access VINCE-NT 
+## 2. Access VINCE-NT 
 
 To access VINCE-NT visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
-### 3. Register a new account
+## 3. Register a new account
 	
 It is possible to submit a vulnerability report without creating an account or logging in. To submit a report as a registered user or for all other purposes, you will need to create an account. There are two options to create an account.
 
