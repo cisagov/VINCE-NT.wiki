@@ -1,12 +1,3 @@
-
-[comment]: # (Keep these links in sync with the _Sidebar)
-[home]: VINCE%E2%80%90NT-Documentation
-[all]: All-Users
-[reporters]: Reporters
-[suppliers]: Suppliers
-
-## Summary
-
 This wiki hosts VINCE-NT documentation.
 
 ## Roles
@@ -15,9 +6,9 @@ This documentation is organized primarily on user roles in VINCE-NT.
 
  * [All users](All-Users) share basic tasks such as creating and managing user accounts, logging in, navigating, and communicating.
 
- * [Reporters][reporters] are users that submit vulnerability reports. By default, all VINCE-NT users can submit vulnerability reports. Reporters are often called researchers or [finders](https://certcc.github.io/CERT-Guide-to-CVD/topics/roles/finder/).
+ * [Reporters](Reporters) are users that submit vulnerability reports. By default, all VINCE-NT users can submit vulnerability reports. Reporters are often called researchers or [finders](https://certcc.github.io/CERT-Guide-to-CVD/topics/roles/finder/).
 
- * [Suppliers][suppliers] (and Supplier organizations or groups) are users who receive vulnerability reports. Suppliers are often called [vendors](https://certcc.github.io/CERT-Guide-to-CVD/topics/roles/vendor/), developers, maintainers, or providers.
+ * [Suppliers](Suppliers) (and Supplier organizations or groups) are users who receive vulnerability reports. Suppliers are often called [vendors](https://certcc.github.io/CERT-Guide-to-CVD/topics/roles/vendor/), developers, maintainers, or providers.
 
  * Observers are users with read-only access to specific cases.
 
