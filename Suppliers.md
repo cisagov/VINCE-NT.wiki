@@ -1,16 +1,14 @@
-# Suppliers 
-
 Suppliers (often called vendors, developers, maintainers, or manufacturers) are users who are notified about reports and need to investigate if and to what extent the reported vulnerabilities affect the Supplier’s products (Components). 
 
-### 1 Register a new account 
+## 1. Register a new account 
 
 See All Users: [Register a new account](All-Users#3-register-a-new-account)
 
-### 2 Communicate outside of a Case 
+## 2. Communicate outside of a Case 
 
 See All Users: [Communicate outside of a Case](#communicate-outside-of-a-case-1)
 
-### 3 Be added to a Supplier Group 
+## 3. Join a Supplier Group 
 
 Request Supplier Group membership from a Coordinator or a Supplier Group Administrator. 
 
@@ -20,15 +18,15 @@ After an existing user is added to a Supplier Group, the User will be able to se
 
 When you first log in, [Dashboard] is selected. You may see Groups you can [Request to join]. 
 
-### 4 Become a Supplier Group Administrator 
+## 4. Become a Supplier Group Administrator 
 
 By policy, the first User associated with a Supplier Group is given administrative privileges for the Group. Communicate externally or within VINCE-NT with a Coordinator to confirm your Supplier organization and email address. 
 
-### 5 Manage Supplier Group 
+## 5. Manage Supplier Group 
 
 Supplier Group Administrators can manage Group membership and Group settings. 
 
-#### 5.1 My Contacts
+### 5.1 My Contacts
 
 1. Select [My Group] in the left sidebar. 
 
