@@ -4,7 +4,7 @@ This section describes general tasks for all users.
 
 ### 1. Terms and Conditions
 
-Use of VINCE-NT is subject to [Terms and Conditions](../Terms-and-Conditions). Your authentication provider may enforce additional Terms of Use.
+Use of VINCE-NT is subject to [Terms and Conditions](Terms-and-Conditions). Your authentication provider may enforce additional Terms of Use.
 
 ### 2. Access VINCE-NT 
 
@@ -234,9 +234,9 @@ For issues related to loggin in, including multi-factor security methods:
 
 #### 9.3 Report a Security Vulnerability in VINCE-NT
 
-1. Report the vulnerability within VINCE-NT.
+1. Report the vulnerability [within VINCE-NT](Reporters#1-report-a-vulnerability).
 
-2. Report the vulnerability using the private vulnerability reporting feature on GitHub.
+2. File a [private report](https://github.com/cisagov/VINCE-NT/security/advisories) through GitHub.
 
 3. Send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
