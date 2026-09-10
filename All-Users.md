@@ -70,7 +70,7 @@ Create an account through the CISA Registration Portal (which uses Okta as the a
 
 16. You should see the CISA ICAM screen including a [VINCE-NT] icon under [My Apps]. Select the [VINCE-NT] icon.
 
-    1.	Alternatively, access [https://vincent.cisa.gov/](https://vincent.cisa.gov/) in a web browser.
+    1.	Alternatively, access [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/) in a web browser.
 
 17.	Select [Log in or sign up].
 
@@ -116,7 +116,7 @@ If you are a U.S. government employee or partner with a CAC or PIV card:
 
 12. You should see the CISA ICAM screen including a [VINCE-NT] icon under [My Apps]. Select the [VINCE-NT] icon.
 
-    1.	Alternatively, access [https://vincent.cisa.gov/](https://vincent.cisa.gov/) in a web browser.
+    1.	Alternatively, access [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/) in a web browser.
 
 13.	Select [Log in or sign up].
 
