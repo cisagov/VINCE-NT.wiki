@@ -13,7 +13,7 @@ This wiki hosts VINCE-NT documentation.
 
 This documentation is organized primarily on user roles in VINCE-NT.
 
- * [All users][all] share basic tasks such as creating and managing user accounts, logging in, navigating, and communicating.
+ * [All users](All-Users) share basic tasks such as creating and managing user accounts, logging in, navigating, and communicating.
 
  * [Reporters][reporters] are users that submit vulnerability reports. By default, all VINCE-NT users can submit vulnerability reports. Reporters are often called researchers or [finders](https://certcc.github.io/CERT-Guide-to-CVD/topics/roles/finder/).
 
