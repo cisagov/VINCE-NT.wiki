@@ -2,7 +2,8 @@
 [home]: VINCE%E2%80%90NT-Documentation
 [faq]: Frequently-Asked-Questions
 [all]: All-Users
-[case-management]: Case-Management
+[case-nav]: Case-Management#1-navigate-to-a-case
+[case-comms]: Case-Management#2-communicate-in-a-case
 [reporters]: Reporters
 [suppliers]: Suppliers
 
@@ -10,6 +11,7 @@
 * [Home][home]
 * [FAQ][faq]
 * [All Users][all]
-  * [Case Management][case-management]
+  * [Case Navigation][case-nav]
+  * [Case Communication][case-comms]
 * [Reporters][reporters]
 * [Suppliers][suppliers]
