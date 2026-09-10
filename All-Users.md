@@ -16,7 +16,7 @@ It is possible to submit a vulnerability report without creating an account or l
 
 2. If you are a U.S. government employee or partner with a CAC or PIV card, see [CAC or PIV card holder](#32-cac-or-piv-card-holder).
 
-#### 3.1 Self-service
+### 3.1 Self-service
 
 Create an account through the CISA Registration Portal (which uses Okta as the authentication provider).
 
@@ -80,7 +80,7 @@ Create an account through the CISA Registration Portal (which uses Okta as the a
 
 20. [Dashboard] is selected. You may see one or more Groups you can [Request to join].
 
-#### 3.2 CAC or PIV card holder
+### 3.2 CAC or PIV card holder
 
 If you are a U.S. government employee or partner with a CAC or PIV card:
 
@@ -126,11 +126,11 @@ If you are a U.S. government employee or partner with a CAC or PIV card:
 
 16. [Dashboard] is selected. You may see one or more Groups you can [Request to join].
 
-### 4. Log in to VINCE-NT
+## 4. Log in to VINCE-NT
 
 After creating an account you can log in to VINCE-NT.
 
-#### 4.1 Self-service
+### 4.1 Self-service
 
 1.   Visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
@@ -144,7 +144,7 @@ After creating an account you can log in to VINCE-NT.
 
 6. You should now be logged in to VINCE-NT.
 
-#### 4.2 CAC or PIV card holder 
+### 4.2 CAC or PIV card holder 
 
 1. Visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
@@ -154,7 +154,7 @@ After creating an account you can log in to VINCE-NT.
 
 5. You should now be logged in to VINCE-NT.
 
-### 5. Log out of VINCE-NT
+## 5. Log out of VINCE-NT
 
 1. Select your profile icon in the upper right corner.
 
@@ -164,7 +164,7 @@ After creating an account you can log in to VINCE-NT.
 
    1. If you log in to VINCE-NT while your authentication provider session is still valid, you will not need to provide credentials.
 
-### 6. Log out of authentication provider (CISA ICAM, Okta)
+## 6. Log out of authentication provider (CISA ICAM, Okta)
 
 1. On the VINCE-NT log out screen, select [Log out of the authentication provider.].
 
@@ -176,7 +176,7 @@ After creating an account you can log in to VINCE-NT.
 
 7. You will be returned to the CISA ICAM login screen. If you authenticate again from this screen, you will be taken to the CISA ICAM screen. You should see a VINCE-NT App icon, select this to return to the VINCE-NT login screen. Select [Log in or sign up] and you will be automatically logged in to VINCE-NT.
 
-### 7. Reset password (for self-service only) 
+## 7. Reset password (for self-service only) 
 
 1. Visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
@@ -204,7 +204,7 @@ After creating an account you can log in to VINCE-NT.
 
 10. If not logged in already, select [Login] or return to the original login window and enter your new credentials.
 
-### 8. Reset MFA (for self-service only)
+## 8. Reset MFA (for self-service only)
 
 1. Visit [https://login.access.cisa.gov/](https://login.access.cisa.gov/).
 
@@ -216,9 +216,9 @@ After creating an account you can log in to VINCE-NT.
 
 5. Edit, Set up, or Remove authentication methods as desired.
 
-### 9. Get Help
+## 9. Get Help
 
-#### 9.1 Logging In
+### 9.1 Logging In
 
 For issues related to loggin in, including multi-factor security methods:
 
@@ -226,13 +226,13 @@ For issues related to loggin in, including multi-factor security methods:
 
 2. Send mail to the [CISA Technical Operations Center](mailto:TOC@cisa.dhs.gov).
 
-#### 9.2 Report a Bug or Request a Feature
+### 9.2 Report a Bug or Request a Feature
 
 1. Visit the CISA VINCE-NT GitHub repository and review existing [issues](https://github.com/cisagov/VINCE-NT/issues). If you do not find a relevant existing issue, file a new issue.
 
 2. Alternatively, send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
-#### 9.3 Report a Security Vulnerability in VINCE-NT
+### 9.3 Report a Security Vulnerability in VINCE-NT
 
 1. Report the vulnerability [within VINCE-NT](Reporters#1-report-a-vulnerability).
 
@@ -240,19 +240,19 @@ For issues related to loggin in, including multi-factor security methods:
 
 3. Send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
-#### 9.4 Report a Code of Conduct Issue
+### 9.4 Report a Code of Conduct Issue
 
 1. Send mail to the [CISA CVD](mailto:cvd@cisa.dhs.gov) team.
 
 2. If the issue involves the CISA CVD team, send mail to [central@cisa.dhs.gov](mailto:central@cisa.dhs.gov).
 
-### 10. Manage Your Account
+## 10. Manage Your Account
 
 1. Select the user icon in the upper right corner of most screens.
 
 2. Select [Profile].
 
-#### 10.1 Change Profile Details
+### 10.1 Change Profile Details
 
 1. Select the [Account] tab.
 
@@ -262,7 +262,7 @@ For issues related to loggin in, including multi-factor security methods:
 
 3. Select [Save changes] at the bottom of the screen.
 
-#### 10.2 Generate an API Key
+### 10.2 Generate an API Key
 
 1. Select the [MFA/API] tab.
 
@@ -276,7 +276,7 @@ For issues related to loggin in, including multi-factor security methods:
 
    1. If you are concerned that your API key was exposed, generate a new API key. This invalidates the previous API key.
 
-#### 10.3 Configure Email Preferences 
+### 10.3 Configure Email Preferences 
 
 1. Select the [Email Preferences] tab.
 
