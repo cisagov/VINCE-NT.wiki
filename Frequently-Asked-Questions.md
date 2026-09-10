@@ -37,13 +37,8 @@ No, VINCE-NT and the [Vulnerability Disclosure Policy (VDP) Platform](https://ww
 
 ### How do I report a Vulnerability? 
 
-Anyone is eligible to report a vulnerability, and you do not need an account.
-
-1. Go to the [VINCE-NT Reporting Page](https://www.vulnerabilties.cisa.gov/).
-2. Click “Submit a Vulnerability Report.”
-3. Complete the form with the required details and submit.
-
-That’s it. Your report will be sent to the CVD team for review and follow-up.
+Anyone is eligible to report a vulnerability, and you do not need an account. See Reporters: [Report a Vulnerability
+](Reporters#1-report-a-vulnerability). That’s it. Your report will be sent to the CVD team for review and follow-up.
 
 ### What should I do if I have questions about VINCE-NT or CVD?
 
