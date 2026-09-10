@@ -1,24 +1,20 @@
-## Background
- 
 The Coordinated Vulnerability Disclosure (CVD) process relies on a common platform that enables researchers and suppliers (IT and OT/ICS) to report, communicate, and coordinate the mitigation of cybersecurity vulnerabilities. From 2020 – Fall 2026, that platform was the Vulnerability Information and Coordination Environment (VINCE), a secure coordination tool sponsored by CISA and hosted by Carnegie Mellon University’s Software Engineering Institute (SEI).
 
 The Vulnerability Information and Coordination Environment New Technology (VINCE-NT) now replaces the legacy VINCE system and serves as the modern platform supporting the CVD process. Sponsored, hosted, and managed by CISA, VINCE-NT introduces updated technology, improved security, and enhanced workflows to strengthen collaboration across the cybersecurity community. This modernization effort advances CISA’s mission to provide secure, efficient tools for handling vulnerability information. For additional details, please refer to [CISA's CVE Vision Paper](https://www.cisa.gov/sites/default/files/2025-09/CISA_Common_Vulnerabilities_and_Exposures_CVE_Program_Vision-v6_CLEAN.pdf).
 
-## Frequently Asked Questions (FAQ)
-
-### What is VINCE-NT? 
+## What is VINCE-NT? 
 
 VINCE-NT is the upgraded version of the VINCE platform. Sponsored, hosted, and managed by CISA, VINCE-NT builds on the foundation of VINCE, introducing modernized technologies, enhanced security features, and improved functionality to better support CISA’s mission of securing critical infrastructure and fostering collaboration among researchers, suppliers, and other stakeholders. The platform streamlines the process of identifying and resolving cybersecurity vulnerabilities, ensuring that vulnerabilities are disclosed, remediated, and communicated in a timely and secure manner. VINCE-NT is part of CISA’s broader effort to lead the cybersecurity community in reducing risk and strengthening the security of critical systems and infrastructure.
 
-### Who will be impacted by the transition from VINCE to VINCE-NT? 
+## Who will be impacted by the transition from VINCE to VINCE-NT? 
 
 The transition to VINCE-NT primarily impacts teams and individuals who have been using the VINCE platform. These users include members of CISA's CVD team, cybersecurity researchers, product suppliers, and other stakeholders involved in the CVD process. These groups rely on the platform to report, coordinate, and remediate vulnerabilities in a secure manner, ensuring that risks to critical infrastructure and systems are mitigated effectively. Other CISA personnel who do not directly use VINCE or participate in vulnerability coordination will experience minimal or no impact. 
 
-### Who are the intended users of VINCE-NT?
+## Who are the intended users of VINCE-NT?
 
 The intended users of VINCE-NT are vulnerability researchers, suppliers, and others involved in the CVD process.
 
-### Why is VINCE being upgraded to VINCE-NT?
+## Why is VINCE being upgraded to VINCE-NT?
 
 VINCE-NT offers enhanced coordination workflows, improved integration with CISA’s internal tools and processes, and an updated user experience, advancing our ability to reduce cybersecurity risk in critical infrastructure and IT systems. Additionally, this change shifts ownership, sponsorship, and management of the platform to CISA.
 
@@ -31,15 +27,15 @@ CISA will process all new vulnerability reports and coordination activities in V
 * Robust Case Metrics: Advanced reporting tracks progress and performance, giving CISA’s CVD team actionable insights to improve coordination.
 * Multi-party Coordination: VINCE-NT supports seamless collaboration among researchers, suppliers, and defenders, accelerating resolution and reducing risk.
 
-### Is VINCE-NT related to CISA VDP?
+## Is VINCE-NT related to CISA VDP?
 
 No, VINCE-NT and the [Vulnerability Disclosure Policy (VDP) Platform](https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform) serve different purposes. The VDP platform is a CISA-managed service that enables Federal Civilian Executive branch agencies to intake, triage, and route vulnerabilities reported by public security researchers for issues found in the agencies own internet-accessible systems. VINCE-NT is a tool designed to support the CVD process by facilitating collaboration and communication between industry stakeholders involved in addressing vulnerabilities which may receive a CVE ID. The CVD process focuses on working with researchers, suppliers, and other stakeholders to coordinate the responsible disclosure and remediation of novel vulnerabilities.
 
-### How do I report a Vulnerability? 
+## How do I report a Vulnerability? 
 
 Anyone is eligible to report a vulnerability, and you do not need an account. See Reporters: [Report a Vulnerability
 ](Reporters#1-report-a-vulnerability). That’s it. Your report will be sent to the CVD team for review and follow-up.
 
-### What should I do if I have questions about VINCE-NT or CVD?
+## What should I do if I have questions about VINCE-NT or CVD?
 
 If you have additional questions, please contact the CVD team at [cvd@cisa.dhs.gov](mailto:cvd@cisa.dhs.gov) or visit CISA's [CVD Program page](https://www.cisa.gov/resources-tools/programs/coordinated-vulnerability-disclosure-program) for more information on CVD.
