@@ -6,7 +6,7 @@ See All Users: [Register a new account](All-Users#3-register-a-new-account)
 
 ## 2. Communicate outside of a Case 
 
-See All Users: [Communicate outside of a Case](#communicate-outside-of-a-case-1)
+See Case Management: [Communicate outside of a Case](Case-Management#3-communicate-outside-of-a-case)
 
 ## 3. Join a Supplier Group 
 
@@ -114,7 +114,7 @@ An email message will be sent to the address associated with your account. You w
 
 ### Navigate to a Case 
 
-See All Users: [Navigate to a Case](#navigate-to-a-case). 
+See Case Management: [Navigate to a Case](Case-Management#1-navigate-to-a-case). 
 
 Suppliers can also navigate to a Case from [Components] 
 
@@ -130,15 +130,15 @@ Case attachments are in the [Case Artifacts] section of a case, on the right sid
 
 ### Add (upload) file attachment to Case 
 
-See All Users: [Add (upload) file attachment to Case](#add-upload-file-attachment-to-case) 
+See Case Management: [Add (upload) file attachment to Case](Case-Management#4-add-upload-file-attachment-to-case) 
 
 ### Remove file attachment from Case
 
-See All Users: [Remove file attachment from Case](#remove-file-attachment-from-case) 
+See Case Management: [Remove file attachment from Case](Case-Management#5-remove-file-attachment-from-case) 
 
 ### Communicate in a Case
 
-See All Users: [Communicate in a Case](#communicate-in-a-case-1). 
+See Case Management: [Communicate in a Case](Case-Management#2-communicate-in-a-case). 
 
 ### Manage Components 
 
