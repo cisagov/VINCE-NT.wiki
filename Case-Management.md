@@ -15,11 +15,11 @@ There are multiple ways to find a Case.
 If you can't find a Case you expected to, you may need to be added to the Case. Contact the person who invited you to access a Case or see All Users: Read and send messages not associated with a Case. 
 
 
-### 2. Communicate in a Case 
+## 2. Communicate in a Case 
 
 Most communications take place in Case Threads. All Case Participants are members of the Official Case Thread. Coordinators can create additional Threads with other sets of Case Participants. 
 
-#### 12.1 Read and send Messages 
+### 2.1 Read and send Messages 
 
 1. Navigate to a Case.
 
@@ -31,11 +31,11 @@ Most communications take place in Case Threads. All Case Participants are member
 
    2. You may be added to additional Case Threads
 
-6. Type and format your message.
+4. Type and format your message.
 
-7. Select [Submit].
+5. Select [Submit].
 
-#### 12.2 Reply in a thread 
+### 2.2 Reply in a thread 
 
 1. Navigate to the Message you want to reply to.
 
@@ -47,7 +47,7 @@ Most communications take place in Case Threads. All Case Participants are member
 
 When drafting Messages, you can @mention Case Participants.
 
-#### 12.3 Create a thread with the Coordinators
+### 2.3 Create a thread with the Coordinators
 
 1. Navigate to a Case.
 
@@ -57,11 +57,11 @@ When drafting Messages, you can @mention Case Participants.
 
 4. Fill out an appropriate subject line, then select [Submit].
 
-### 13 Communicate outside of a Case
+## 3 Communicate outside of a Case
 
 In addition to communicating in a Case, VINCE-NT users can send and receive Messages to the Coordination Team. 
 
-#### 13.1 Read non-Case Messages
+### 3.1 Read non-Case Messages
 
 1. Select [Inbox] on the left sidebar.
 
@@ -69,7 +69,7 @@ In addition to communicating in a Case, VINCE-NT users can send and receive Mess
 
 3. Read messages in the [Your messages] window or the Thread.
 
-#### 13.2 Send a new non-Case Message to the Coordination Team
+### 3.2 Send a new non-Case Message to the Coordination Team
 
 1. Select [Inbox] on the left sidebar.
 
@@ -79,7 +79,7 @@ In addition to communicating in a Case, VINCE-NT users can send and receive Mess
 
 4. Select [Submit].
 
-#### 13.3 Reply to a Message Thread
+### 3.3 Reply to a Message Thread
 
 1. Select [Inbox] on the left sidebar.
 
@@ -89,7 +89,7 @@ In addition to communicating in a Case, VINCE-NT users can send and receive Mess
 
 4. Select [Send].
 
-### 14 Add (upload) file attachment to Case
+## 14 Add (upload) file attachment to Case
 
 1. Navigate to a Case 
 
@@ -102,7 +102,7 @@ In addition to communicating in a Case, VINCE-NT users can send and receive Mess
 Note: The file attachment is immediately available to all Case participants
 
 
-### 15 Remove file attachment from Case 
+## 15 Remove file attachment from Case 
 
 1. In the [Case Files] section, select the [three dots].
 
