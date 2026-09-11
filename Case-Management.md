@@ -10,7 +10,7 @@ There are multiple ways to find a Case.
 
 3. Option 3: Search for a Case using the Search bar at the top of the screen. 
 
-4. Option 4: See also Suppliers: Navigate to a Case. 
+4. Option 4: See also [Suppliers: Navigate to a Case](Suppliers#6-navigate-to-a-case). 
 
 If you can't find a Case you expected to, you may need to be added to the Case. Contact the person who invited you to access a Case or see All Users: Read and send messages not associated with a Case. 
 
