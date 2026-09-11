@@ -112,7 +112,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 An email message will be sent to the address associated with your account. You will also be notified via the bell icon in the top right corner of most screens. 
 
-### Navigate to a Case 
+## 6. Navigate to a Case 
 
 See Case Management: [Navigate to a Case](Case-Management#1-navigate-to-a-case). 
 
@@ -124,33 +124,33 @@ Suppliers can also navigate to a Case from [Components]
 
 3. On the Component Detail screen, select the [Cases] tab 
 
-### Access case attachments 
+## 7. Access case attachments 
 
 Case attachments are in the [Case Artifacts] section of a case, on the right side of a case screen. 
 
-### Add (upload) file attachment to Case 
+## 8. Add (upload) file attachment to Case 
 
 See Case Management: [Add (upload) file attachment to Case](Case-Management#4-add-upload-file-attachment-to-case) 
 
-### Remove file attachment from Case
+## 9. Remove file attachment from Case
 
 See Case Management: [Remove file attachment from Case](Case-Management#5-remove-file-attachment-from-case) 
 
-### Communicate in a Case
+## 10. Communicate in a Case
 
 See Case Management: [Communicate in a Case](Case-Management#2-communicate-in-a-case). 
 
-### Manage Components 
+## 11. Manage Components 
 
 Components are arbitrary units of software such as products, projects, packages, operating systems, libraries, repositories. A Supplier Group Administrator you can manage Components. 
 
-#### Manage Components 
+### 11.1 Manage Components 
 
 1. Navigate to [Components] the left side bar 
 
 2. On the [Components List] screen, select [Manage Components] 
 
-#### Add Component 
+### 11.2 Add Component 
 
 1. Select [Add Component] 
 
@@ -158,7 +158,7 @@ Components are arbitrary units of software such as products, projects, packages,
 
 3. Click the blue [Submit] button on the bottom right of the window to save the new Component and its Status 
 
-#### Remove Component  
+### 11.3 Remove Component  
 
 1. On the [Components List] screen, select a component check box you would like to remove 
 
@@ -168,7 +168,7 @@ Components are arbitrary units of software such as products, projects, packages,
 
 4. Select [Delete] once you confirm the proposed deletion. 
 
-#### Upload SBOM (SPDX)  
+### 11.4 Upload SBOM (SPDX)  
 
 1. In the [Manage Components] drop down, select [Upload SBOM (SPDX)] 
 
@@ -176,7 +176,7 @@ Components are arbitrary units of software such as products, projects, packages,
 
 3. Click [Submit], and the SBOM components will be imported.
 
-### Become aware of a draft Advisory 
+## 12. Become aware of a draft Advisory 
 
 You can access a draft Advisory after a Coordinator has shared it. 
 
@@ -192,7 +192,7 @@ Option 2:
 
 2. In [Case Details], [ADVISORY], select [DRAFT] or the download icon 
 
-### Review advisory (CSAF) content 
+### 12.1 Review advisory (CSAF) content 
 
 1. Navigate to a Case 
 
@@ -200,7 +200,7 @@ Option 2:
 
 3. To ask questions or provide feedback, [Communicate in a Case Thread](bookmark://_Read__and) 
 
-### Review CVE Record content 
+### 12.2 Review CVE Record content 
 
 You can access draft CVE Record content after a Coordinator has shared it. 
 
@@ -210,11 +210,11 @@ You can access draft CVE Record content after a Coordinator has shared it.
 
 3. Select a Vulnerability and twist open the content.
 
-### Provide Status information 
+## 13. Provide Status information 
 
 Note that a Coordinator must approve new or changed Status information before it will appear in an Advisory (including CVE Records and CSAF). 
 
-#### Add Status
+### 13.1 Add Status
 
 NOTE: At least one vulnerability must exist in order to add status to a Case.
 
@@ -258,7 +258,7 @@ NOTE: All supplier-provided status information must be approved by a Coordinator
 
 15. Select [Submit].
 
-#### Edit existing Status 
+### 13.2 Edit existing Status 
 
 1. Navigate to the Case.
 
@@ -272,6 +272,6 @@ NOTE: All supplier-provided status information must be approved by a Coordinator
 
 5. Select [Submit].
 
-### Provide a Vendor Statement 
+### 13.3 Provide a Vendor Statement 
 
 In SEI VINCE, Suppliers (Vendors) can provide a Vendor Statement. In VINCE-NT, Suppliers can manage their Components and provide Status information, including Remediation Category, URL, and Remediation Details.
