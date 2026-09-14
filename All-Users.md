@@ -140,7 +140,7 @@ After creating an account you can log in to VINCE-NT.
 
 4.   You may need to enter your email address and select [Next].
 
-5.   You may also need to select either an MFA method or password and follow the prompts.
+5.   You may also need to select either an MFA method, password, or both, and follow the prompts.
 
 6. You should now be logged in to VINCE-NT.
 
