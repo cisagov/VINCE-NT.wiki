@@ -30,20 +30,20 @@ When you first submit a Report, a provisional Case is created in Pending status.
 
 After a Coordinator marks the Report as Active, the Report is turned into a Case. After a Report (Case) has been marked Active, you can see the new Case. 
 
-See [All Users: Navigate to a Case](#navigate-to-a-case) 
+See [All Users: Navigate to a Case](Case-Management#1-navigate-to-a-case) 
 
 ## 4. Add (upload) file attachment to Case 
 
-See All Users: [Add (upload) file attachment to Case](#add-upload-file-attachment-to-case) 
+See All Users: [Add (upload) file attachment to Case](Case-Management#4-add-upload-file-attachment-to-case) 
 
 ## 5. Remove file attachment from Case 
 
-See All Users: [Remove file attachment from Case](#remove-file-attachment-from-case) 
+See All Users: [Remove file attachment from Case](Case-Management#5-remove-file-attachment-from-case) 
 
 ## 6. Communicate outside of a Case 
 
-See All Users: [Communicate outside of a Case](#communicate-outside-of-a-case-1) 
+See All Users: [Communicate outside of a Case](Case-Management#3-communicate-outside-of-a-case) 
 
 ## 7. Communicate in a Case 
 
-See All Users: [Communicate in a Case](#communicate-in-a-case-1)
+See All Users: [Communicate in a Case](Case-Management#2-communicate-in-a-case)
