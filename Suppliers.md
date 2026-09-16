@@ -26,7 +26,9 @@ After an existing user is added to a Supplier Group, the User will be able to se
 
 ## 3. Become a Supplier Group Administrator 
 
-By policy, the first User associated with a Supplier Group is given administrative privileges for the Group. Communicate externally or within VINCE-NT with a Coordinator to confirm your Supplier organization and email address. 
+By default, the first User associated with a new Supplier Group is given administrative privileges for the Group. Communicate externally or within VINCE-NT with a Coordinator to confirm your Supplier organization and email address.
+
+To be made a Group Administrator, talk to your current Group Administrator or the Coordination Team.
 
 ## 4. Manage Supplier Group 
 
@@ -110,7 +112,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
    1. Copy the API key. You can select the API key to copy it. 
 
-   2. You will not be able to access the API key after generating it. 
+   2. You will not be able to access the API key after generating it. Save the key somewhere safe. 
 
 3. In the [ACTION] column select the appropriate icons to [Remove API Key] or [Refresh API Key]. 
 
