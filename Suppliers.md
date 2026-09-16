@@ -2,13 +2,9 @@ Suppliers (often called vendors, developers, maintainers, or manufacturers) are 
 
 ## 1. Register a new account 
 
-See All Users: [Register a new account](All-Users#3-register-a-new-account)
+See All Users: [Register a new account](All-Users#3-register-a-new-account).
 
-## 2. Communicate outside of a Case 
-
-See Case Management: [Communicate outside of a Case](Case-Management#3-communicate-outside-of-a-case)
-
-## 3. Join a Supplier Group 
+## 2. Join a Supplier Group 
 
 Request Supplier Group membership from a Coordinator or a Supplier Group Administrator. 
 
@@ -18,15 +14,15 @@ After an existing user is added to a Supplier Group, the User will be able to se
 
 When you first log in, [Dashboard] is selected. You may see Groups you can [Request to join]. 
 
-## 4. Become a Supplier Group Administrator 
+## 3. Become a Supplier Group Administrator 
 
 By policy, the first User associated with a Supplier Group is given administrative privileges for the Group. Communicate externally or within VINCE-NT with a Coordinator to confirm your Supplier organization and email address. 
 
-## 5. Manage Supplier Group 
+## 4. Manage Supplier Group 
 
 Supplier Group Administrators can manage Group membership and Group settings. 
 
-### 5.1 My Contacts
+### 4.1 My Contacts
 
 1. Select [My Group] in the left sidebar. 
 
@@ -38,51 +34,51 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 5. To revoke administrative permissions, select the crown icon in the [ADMIN] column. 
 
-6. To add, edit, or remove Group members select [Manage] in the upper right corner 
+6. To add, edit, or remove Group members select [Manage] in the upper right corner. 
 
    1. [Add Contact]
 
-      1. Select [Manage], [Add Contact]
+      1. Select [Manage], [Add Contact].
 
-      2. Enter an email address and optionally a Name and Phone Number 
+      2. Enter an email address and optionally a Name and Phone Number. 
 
-      3. Select [Submit] 
+      3. Select [Submit]. 
 
-      4. An invitation message will be sent to the specified email address 
+      4. An invitation message will be sent to the specified email address. 
 
    2. [Edit Contact] 
 
-      1. Select a Contact 
+      1. Select a Contact. 
 
-      2. Select [Manage], [Edit Contact] 
+      2. Select [Manage], [Edit Contact]. 
 
-      3. Make changes 
+      3. Make changes. 
 
-      4. Select [Submit] 
+      4. Select [Submit].
 
    3. [Remove Contact]
 
-      1. Select a contact 
+      1. Select a contact. 
 
-      2. Select [Manage], [Remove Contact] 
+      2. Select [Manage], [Remove Contact]. 
 
-      3. To confirm removal select [Delete] in the confirmation dialog 
+      3. To confirm removal select [Delete] in the confirmation dialog. 
 
-### 5.2 Contact Information 
+### 4.2 Contact Information 
 
-1. Select the [Contact Information] tab 
+1. Select the [Contact Information] tab. 
 
-2. Modify [Organization Contact Information] 
+2. Modify [Organization Contact Information]. 
 
 3. Note that [SUPPORT EMAIL ADDRESS] entries are used for Group notifications and cannot be used for user accounts. 
 
-### 5.3 Permissions 
+### 4.3 Permissions 
 
-1. Select the [Permissions] tab 
+1. Select the [Permissions] tab. 
 
-2. By default [Group Case Permissions] are set to [All verified users have read/write access to all cases]  
+2. By default [Group Case Permissions] are set to [All verified users have read/write access to all cases].  
 
-3. To manage permissions on a per-case basis, select [Select individual access permissions per user] 
+3. To manage permissions on a per-case basis, select [Select individual access permissions per user]. 
 
    1. Supplier Group Administrators have full permissions to all Cases. 
 
@@ -90,55 +86,59 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
    3. For each Case, select [READ], [READ/WRITE], or [NO ACCESS]. 
 
-### 5.4 Unverified Users 
+### 4.4 Unverified Users 
 
 1. Select the [Unverified Users] tab. 
 
 2. [Verify] or [Remove] users that are requesting access to your Group. 
 
-### 5.5 API 
+### 4.5 API 
 
-1. Select the [API] tab 
+1. Select the [API] tab. 
 
-2. Select [Add API Key] to add Group API Keys 
+2. Select [Add API Key] to add Group API Keys. 
 
    1. Copy the API key. You can select the API key to copy it. 
 
    2. You will not be able to access the API key after generating it. 
 
-3. In the [ACTION] column select the appropriate icons to [Remove API Key] or [Refresh API Key] 
+3. In the [ACTION] column select the appropriate icons to [Remove API Key] or [Refresh API Key]. 
 
-### 5.6 Be notified of new Cases 
+### 4.6 Be notified of new Cases 
 
 An email message will be sent to the address associated with your account. You will also be notified via the bell icon in the top right corner of most screens. 
 
-## 6. Navigate to a Case 
+## 5. Navigate to a Case 
 
 See Case Management: [Navigate to a Case](Case-Management#1-navigate-to-a-case). 
 
-Suppliers can also navigate to a Case from [Components] 
+Suppliers can also navigate to a Case from [Components]. 
 
-1. Select [Components] in left sidebar 
+1. Select [Components] in left sidebar. 
 
-2. Select a Component 
+2. Select a Component. 
 
-3. On the Component Detail screen, select the [Cases] tab 
+3. On the Component Detail screen, select the [Cases] tab.
 
-## 7. Access case attachments 
+## 6. Access case attachments
 
 Case attachments are in the [Case Artifacts] section of a case, on the right side of a case screen. 
 
-## 8. Add (upload) file attachment to Case 
+## 7. Add (upload) file attachment to Case 
 
-See Case Management: [Add (upload) file attachment to Case](Case-Management#4-add-upload-file-attachment-to-case) 
+See Case Management: [Add (upload) file attachment to Case](Case-Management#4-add-upload-file-attachment-to-case).
 
-## 9. Remove file attachment from Case
+## 8. Remove file attachment from Case
 
-See Case Management: [Remove file attachment from Case](Case-Management#5-remove-file-attachment-from-case) 
+See Case Management: [Remove file attachment from Case](Case-Management#5-remove-file-attachment-from-case).
 
-## 10. Communicate in a Case
+## 9. Communicate in a Case
 
-See Case Management: [Communicate in a Case](Case-Management#2-communicate-in-a-case). 
+See Case Management: [Communicate in a Case](Case-Management#2-communicate-in-a-case).
+
+## 10. Communicate outside of a Case 
+
+See Case Management: [Communicate outside of a Case](Case-Management#3-communicate-outside-of-a-case).
 
 ## 11. Manage Components 
 
@@ -146,23 +146,23 @@ Components are arbitrary units of software such as products, projects, packages,
 
 ### 11.1 Manage Components 
 
-1. Navigate to [Components] the left side bar 
+1. Navigate to [Components] the left side bar. 
 
-2. On the [Components List] screen, select [Manage Components] 
+2. On the [Components List] screen, select [Manage Components].
 
 ### 11.2 Add Component 
 
-1. Select [Add Component] 
+1. Select [Add Component]. 
 
-2. In the [Add Component Status] popup, enter component information 
+2. In the [Add Component Status] popup, enter component information.
 
-3. Click the blue [Submit] button on the bottom right of the window to save the new Component and its Status 
+3. Click the blue [Submit] button on the bottom right of the window to save the new Component and its Status.
 
 ### 11.3 Remove Component  
 
-1. On the [Components List] screen, select a component check box you would like to remove 
+1. On the [Components List] screen, select a component check box you would like to remove. 
 
-2. In the [Manage Components] drop down, select [Remove Component] 
+2. In the [Manage Components] drop down, select [Remove Component]. 
 
 3. A [Confirm this action] pop-up will appear, asking if you are sure you would like to remove the following components. 
 
@@ -170,7 +170,7 @@ Components are arbitrary units of software such as products, projects, packages,
 
 ### 11.4 Upload SBOM (SPDX)  
 
-1. In the [Manage Components] drop down, select [Upload SBOM (SPDX)] 
+1. In the [Manage Components] drop down, select [Upload SBOM (SPDX)]. 
 
 2. A [Upload SBOM file (SPDX format) to load components] pop-up will appear, allowing you to browse and select a SBOM file. 
 
@@ -182,23 +182,23 @@ You can access a draft Advisory after a Coordinator has shared it.
 
 Option 1: 
 
-1. Select [Dashboard] in the left sidebar 
+1. Select [Dashboard] in the left sidebar. 
 
-2. Review [Recent Activity] in the upper right 
+2. Review [Recent Activity] in the upper right. 
 
 Option 2: 
 
-1. Navigate to a Case 
+1. Navigate to a Case. 
 
-2. In [Case Details], [ADVISORY], select [DRAFT] or the download icon 
+2. In [Case Details], [ADVISORY], select [DRAFT] or the download icon. 
 
 ### 12.1 Review advisory (CSAF) content 
 
-1. Navigate to a Case 
+1. Navigate to a Case.
 
-2. In [Case Details], [ADVISORY], select [DRAFT] or the download icon 
+2. In [Case Details], [ADVISORY], select [DRAFT] or the download icon. 
 
-3. To ask questions or provide feedback, [Communicate in a Case Thread](bookmark://_Read__and) 
+3. To ask questions or provide feedback, [Communicate in a Case Thread](Case-Management#2-communicate-in-a-case). 
 
 ### 12.2 Review CVE Record content 
 
