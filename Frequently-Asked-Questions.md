@@ -1,4 +1,4 @@
-The Coordinated Vulnerability Disclosure (CVD) process relies on a common platform that enables researchers and suppliers (IT and OT/ICS) to report, communicate, and coordinate the mitigation of cybersecurity vulnerabilities. From 2020 – Fall 2026, that platform was the Vulnerability Information and Coordination Environment (VINCE), a secure coordination tool sponsored by CISA and hosted by Carnegie Mellon University’s Software Engineering Institute (SEI).
+The Coordinated Vulnerability Disclosure (CVD) process relies on a common platform that enables researchers and suppliers (IT and OT/ICS) to report, communicate, and coordinate the mitigation of cybersecurity vulnerabilities. From 2020 – September 17, 2026, that platform was the Vulnerability Information and Coordination Environment (VINCE), a secure coordination tool sponsored by CISA and hosted by Carnegie Mellon University’s Software Engineering Institute (SEI).
 
 The Vulnerability Information and Coordination Environment New Technology (VINCE-NT) now replaces the legacy VINCE system and serves as the modern platform supporting the CVD process. Sponsored, hosted, and managed by CISA, VINCE-NT introduces updated technology, improved security, and enhanced workflows to strengthen collaboration across the cybersecurity community. This modernization effort advances CISA’s mission to provide secure, efficient tools for handling vulnerability information. For additional details, please refer to [CISA's CVE Vision Paper](https://www.cisa.gov/sites/default/files/2025-09/CISA_Common_Vulnerabilities_and_Exposures_CVE_Program_Vision-v6_CLEAN.pdf).
 
@@ -13,6 +13,12 @@ The transition to VINCE-NT primarily impacts teams and individuals who have been
 ## Who are the intended users of VINCE-NT?
 
 The intended users of VINCE-NT are vulnerability researchers, suppliers, and others involved in the CVD process.
+
+## What will happen to active VINCE cases?
+Active VINCE cases will be transitioned over the coming weeks following VINCE-NT go-live on September 17, 2026. Your case coordinator will reach out and convey the transition date within the VINCE case. 
+
+## What will happen to inactive VINCE cases?
+Historical case data will be available for the foreseeable future within VINCE.
 
 ## Why is VINCE being upgraded to VINCE-NT?
 
