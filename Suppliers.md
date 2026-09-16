@@ -26,7 +26,7 @@ After an existing user is added to a Supplier Group, the User will be able to se
 
 ## 3. Become a Supplier Group Administrator 
 
-By default, the first User associated with a new Supplier Group is given administrative privileges for the Group. Communicate externally or within VINCE-NT with a Coordinator to confirm your Supplier organization and email address.
+By default, the first User associated with a new Supplier Group is given administrative privileges for the Group.
 
 To be made a Group Administrator, talk to your current Group Administrator or the Coordination Team.
 
