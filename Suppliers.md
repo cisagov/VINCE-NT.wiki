@@ -6,13 +6,23 @@ See All Users: [Register a new account](All-Users#3-register-a-new-account).
 
 ## 2. Join a Supplier Group 
 
-Request Supplier Group membership from a Coordinator or a Supplier Group Administrator. 
+Option 1: If your organization does not already exist as a Supplier Group within VINCE-NT:
 
-If a new user’s email address has been added to a Supplier Group, they will be added to the Supplier Group as soon as the new user signs up and logs in using the same email address. 
+   1. Navigate to [Inbox].
+
+   2. Send a message to the Coordination Team and request the creation of a Supplier Group.
+
+   3. The Coordination Team will create a Supplier Group and determine the first Group Administrator.
+
+Option 2: If your organization already has a Supplier Group within VINCE-NT:
+
+   1. Ask your Supplier Group Administrator to add your email address to the Supplier Group. This can happen before or after registering a new account.
+
+   2. If a new user’s email address has already been added to a Supplier Group, they will be added to the Supplier Group as soon as the new user signs up and logs in using the same email address.
+
+Option 3: When you first log in, [Dashboard] is selected. You may see Groups you can [Request to join], likely including your organization's Supplier Group.
 
 After an existing user is added to a Supplier Group, the User will be able to see Group information under [My Group] in the left sidebar. 
-
-When you first log in, [Dashboard] is selected. You may see Groups you can [Request to join]. 
 
 ## 3. Become a Supplier Group Administrator 
 
