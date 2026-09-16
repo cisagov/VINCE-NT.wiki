@@ -184,7 +184,7 @@ After creating an account you can log in to VINCE-NT.
 
 3. Enter your email address and select [Next].
 
-4. If prompted with the password screen, proceed to step 4.
+4. If prompted with the password screen, proceed to step 5.
 
    1. If prompted with a non-password authentication option, select [Verify with something else] then select [Password]
 
@@ -204,7 +204,7 @@ After creating an account you can log in to VINCE-NT.
 
 10. If not logged in already, select [Login] or return to the original login window and enter your new credentials.
 
-## 8. Reset MFA (for self-service only)
+## 8. Manage MFA Methods (for self-service only)
 
 1. Visit [https://login.access.cisa.gov/](https://login.access.cisa.gov/).
 
@@ -212,7 +212,7 @@ After creating an account you can log in to VINCE-NT.
 
 3. Select the dropdown under your profile name in the top right, select [Account settings].
 
-4. Scroll down to Security Methods
+4. Scroll down to Security Methods.
 
 5. Edit, Set up, or Remove authentication methods as desired.
 
@@ -220,7 +220,7 @@ After creating an account you can log in to VINCE-NT.
 
 ### 9.1 Logging In
 
-For issues related to loggin in, including multi-factor security methods:
+For issues related to logging in, including multi-factor security method and password resets:
 
 1. Visit [https://access.cisa.gov/faq](https://access.cisa.gov/faq "CISA Registration Portal Frequently Asked Questions").
 
