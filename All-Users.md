@@ -268,7 +268,7 @@ For issues related to logging in, including multi-factor security method and pas
 
 3. Select [Save changes] at the bottom of the screen.
 
-### 10.2 Generate an API Key
+### 10.2 Generate an [API](api) Key
 
 1. Select the [MFA/API] tab.
 
