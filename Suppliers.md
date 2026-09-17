@@ -1,4 +1,4 @@
-Suppliers (often called vendors, developers, maintainers, or manufacturers) are users who are notified about reports and need to investigate if and to what extent the reported vulnerabilities affect the Supplier’s products (Components). 
+Suppliers (often called vendors, developers, maintainers, or manufacturers) are users who are notified about reports and need to investigate if and to what extent the reported vulnerabilities affect the Supplier’s Components.
 
 ## 1. Register a new account 
 
