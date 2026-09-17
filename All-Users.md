@@ -8,7 +8,7 @@ Use of VINCE-NT is subject to [Terms and Conditions](Terms-and-Conditions). Your
 
 To access VINCE-NT visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
-## 3. Register a new account
+## 3. Register a New Account
 	
 It is possible to submit a vulnerability report without creating an account or logging in. To submit a report as a registered user or for all other purposes, you will need to create an account. There are two options to create an account.
 
@@ -80,7 +80,7 @@ Create an account through the CISA Registration Portal (which uses Okta as the a
 
 20. [Dashboard] is selected. You may see one or more Groups you can [Request to join].
 
-### 3.2 CAC or PIV card holder
+### 3.2 CAC or PIV Card Holder
 
 If you are a U.S. government employee or partner with a CAC or PIV card:
 
@@ -144,7 +144,7 @@ After creating an account you can log in to VINCE-NT.
 
 6. You should now be logged in to VINCE-NT.
 
-### 4.2 CAC or PIV card holder 
+### 4.2 CAC or PIV Card Holder 
 
 1. Visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
@@ -154,7 +154,7 @@ After creating an account you can log in to VINCE-NT.
 
 5. You should now be logged in to VINCE-NT.
 
-### 4.3 Now what?
+### 4.3 Now What?
 
 1. As a Reporter, you might want to [report a vulnerability](Reporters#1-report-a-vulnerability) or [view Cases](Case-Management#1-navigate-to-a-case) you have previously reported.
 
@@ -170,7 +170,7 @@ After creating an account you can log in to VINCE-NT.
 
    1. If you log in to VINCE-NT while your authentication provider session is still valid, you will not need to provide credentials.
 
-## 6. Log out of authentication provider (CISA ICAM, Okta)
+## 6. Log out of Authentication Provider (CISA ICAM, Okta)
 
 1. On the VINCE-NT log out screen, select [Log out of the authentication provider.].
 
@@ -182,7 +182,7 @@ After creating an account you can log in to VINCE-NT.
 
 7. You will be returned to the CISA ICAM login screen. If you authenticate again from this screen, you will be taken to the CISA ICAM screen. You should see a VINCE-NT App icon, select this to return to the VINCE-NT login screen. Select [Log in or sign up] and you will be automatically logged in to VINCE-NT.
 
-## 7. Reset password (for self-service only) 
+## 7. Reset Password (for self-service only) 
 
 1. Visit [https://vulnerabilities.cisa.gov/](https://vulnerabilities.cisa.gov/ "VINCE-NT").
 
