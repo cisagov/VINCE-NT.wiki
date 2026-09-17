@@ -33,7 +33,7 @@ CISA will process all new vulnerability reports and coordination activities in V
 * Robust Case Metrics: Advanced reporting tracks progress and performance, giving CISA’s CVD team actionable insights to improve coordination.
 * Multi-party Coordination: VINCE-NT supports seamless collaboration among researchers, suppliers, and defenders, accelerating resolution and reducing risk.
 
-## How else is VINCE-NT different that VINCE?
+## How else is VINCE-NT different than VINCE?
 
 VINCE-NT uses slightly different terms than VINCE and other common jargon.
 
