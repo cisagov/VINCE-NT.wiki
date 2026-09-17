@@ -33,6 +33,18 @@ CISA will process all new vulnerability reports and coordination activities in V
 * Robust Case Metrics: Advanced reporting tracks progress and performance, giving CISA’s CVD team actionable insights to improve coordination.
 * Multi-party Coordination: VINCE-NT supports seamless collaboration among researchers, suppliers, and defenders, accelerating resolution and reducing risk.
 
+## How else is VINCE-NT different that VINCE?
+
+VINCE-NT uses slightly different terms than VINCE and other common jargon.
+
+| VINCE-NT  | VINCE (and other)             |
+| ---       | ---                           |
+| Supplier  | vendor, developer, maintainer |
+| Component | product (CVE, CSAF)           |
+| Reporter  | researcher, finder            |
+
+A more significant difference is that VINCE-NT supports more specific and formal vulnerability status information than [Vendor Information](https://www.kb.cert.org/vuls/help/fieldhelp/#vendorinfo) provided in VINCE-generated [Vulnerability Notes](https://www.kb.cert.org/vuls/). This aligns more closely with [CSAF](https://www.csaf.io/) and the [CVE Record Format](https://www.cve.org/AllResources/CveServices#CveRecordFormat).
+
 ## Is VINCE-NT related to CISA VDP?
 
 No, VINCE-NT and the [Vulnerability Disclosure Policy (VDP) Platform](https://www.cisa.gov/resources-tools/services/vulnerability-disclosure-policy-vdp-platform) serve different purposes. The VDP platform is a CISA-managed service that enables Federal Civilian Executive branch agencies to intake, triage, and route vulnerabilities reported by public security researchers for issues found in the agencies own internet-accessible systems. VINCE-NT is a tool designed to support the CVD process by facilitating collaboration and communication between industry stakeholders involved in addressing vulnerabilities which may receive a CVE ID. The CVD process focuses on working with researchers, suppliers, and other stakeholders to coordinate the responsible disclosure and remediation of novel vulnerabilities.
