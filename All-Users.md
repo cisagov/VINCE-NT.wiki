@@ -154,6 +154,12 @@ After creating an account you can log in to VINCE-NT.
 
 5. You should now be logged in to VINCE-NT.
 
+### 4.3 Now what?
+
+1. As a Reporter, you might want to [report a vulnerability](Reporters#1-report-a-vulnerability) or [view Cases](Case-Management#1-navigate-to-a-case) you have previously reported.
+
+2. If you are a Supplier, you might want to [create](Suppliers#2-create-a-supplier-group) or [join](Suppliers#3-join-a-supplier-group) an existing Supplier Group or [view your Cases](Case-Management#1-navigate-to-a-case).
+
 ## 5. Log out of VINCE-NT
 
 1. Select your profile icon in the upper right corner.
