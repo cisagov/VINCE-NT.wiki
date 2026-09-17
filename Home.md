@@ -1,1 +1,0 @@
-Start [here](VINCE%E2%80%90NT-Documentation).
