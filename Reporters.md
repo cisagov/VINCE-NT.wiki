@@ -34,9 +34,9 @@ See [All Users: Navigate to a Case](Case-Management#1-navigate-to-a-case)
 
 ## 4. Add (upload) file attachment to Case 
 
-See All Users: [Add (upload) file attachment to Case](Case-Management#4-add-upload-file-attachment-to-case) 
+See All Users: [Add (upload) File Attachment to Case](Case-Management#4-add-upload-file-attachment-to-case) 
 
-## 5. Remove file attachment from Case 
+## 5. Remove File Attachment From Case 
 
 See All Users: [Remove file attachment from Case](Case-Management#5-remove-file-attachment-from-case) 
 
