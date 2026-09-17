@@ -42,7 +42,7 @@ Regulators may be involved in coordination, or vulnerability details may be shar
 
 ## Access for Federally Restricted Contacts and Entities
 
-CISA will consider the status of reporters, suppliers, and any other case participants under other federal programs such as the Consolidated Screening List (CSL), Office of Foreign Assets Control (OFAC), and Specially Designated Nationals (SDN) and Blocked Persons List before coordinating with the contact or entity. If a contact or entity is subject to any of these or other such restrictions, a CISA coordinator will determine next steps with regards to coordination with the contact or entity as needed.
+CISA will consider the status of reporters, suppliers, and any other case participants under other federal programs such as the [Consolidated Screening List (CSL)](https://www.trade.gov/consolidated-screening-list), [Office of Foreign Assets Control (OFAC)](https://ofac.treasury.gov/), and [Specially Designated Nationals (SDN) and Blocked Persons List](https://ofac.treasury.gov/faqs/topic/1631) before coordinating with the contact or entity. If a contact or entity is subject to any of these or other such restrictions, a CISA coordinator will determine next steps with regards to coordination with the contact or entity as needed.
 
 ## CNA (CVE Numbering Authority) Disclosure and Engagement
 
