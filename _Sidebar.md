@@ -6,6 +6,7 @@
 [case-comms]: Case-Management#2-communicate-in-a-case
 [reporters]: Reporters
 [suppliers]: Suppliers
+[t-and-c]: Terms-and-Conditions
 
 # VINCE-NT Documentation
 * [Home][home]
@@ -15,3 +16,4 @@
   * [Case Communication][case-comms]
 * [Reporters][reporters]
 * [Suppliers][suppliers]
+* [Terms and Conditions][t-and-c]
