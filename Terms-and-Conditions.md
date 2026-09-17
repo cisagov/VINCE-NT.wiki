@@ -1,3 +1,9 @@
+## Vulnerability Information and Coordination Environment – New Technologies (VINCE‐NT): Terms and Conditions
+
+As of September 16, 2026
+
+This is a GitHub wiki representation of the [offical PDF version](../blob/main/assets/VINCE-NT_Terms_and_Conditions_v9_FINAL.pdf).
+
 ## Platform Etiquette and Expectations
 
 All users (including all relevant stakeholders, vulnerability reporters, software manufacturers, maintainers, suppliers, and services providers) will act with respect and professionalism when using VINCE-NT. All users will refrain from using offensive language, personal attacks, threats, discrimination, or harassment. These behaviors are not tolerated within VINCE-NT.
@@ -8,15 +14,15 @@ CISA will not link to any website that exhibits hate, bias or discrimination. Fu
 
 * At CISA's sole discretion.
 
-For more information, please see the DHS Privacy Policy.
+For more information, please see the [DHS Privacy Policy](https://www.dhs.gov/privacy-policy).
 
 While communicating in VINCE-NT, all shared information must pertain directly to a reported vulnerability or related case. Users should ensure that all messages are clearly written and remain relevant to the discussed vulnerability and/or case. It is strictly forbidden for users to submit classified government data.
 
-For any information submitted by a non-federal entity through VINCE-NT that falls within the definitions of a cyber threat indicator (CTI) or defensive measure (DM) at 6 U.S.C. § 650 and is submitted for a cybersecurity purpose, CISA deems any such CTI and DM as submitted under section 104(c) and 105(c)(1)(B) of the Cybersecurity Information Sharing Act of 2015 (CISA 2015). Please do not include personal information not directly related to a cybersecurity threat in any submissions to VINCE-NT. For more information about sharing cyber threat indicators and defensive measures with the Federal Government under CISA 2015, see Automated Indicator Sharing (AIS).
+For any information submitted by a non-federal entity through VINCE-NT that falls within the definitions of a cyber threat indicator (CTI) or defensive measure (DM) at 6 U.S.C. § 650 and is submitted for a cybersecurity purpose, CISA deems any such CTI and DM as submitted under section 104(c) and 105(c)(1)(B) of the Cybersecurity Information Sharing Act of 2015 (CISA 2015). Please do not include personal information not directly related to a cybersecurity threat in any submissions to VINCE-NT. For more information about sharing cyber threat indicators and defensive measures with the Federal Government under CISA 2015, see [Automated Indicator Sharing (AIS)](https://www.cisa.gov/ais).
 
 All users must adhere to all applicable privacy laws and federal regulations. Additionally, requests pursuant to the Freedom of Information Act (FOIA) will undergo federal review and adjudication. Though CISA is a Vulnerabilities Equities Process (VEP) member, submissions made by external reporters via VINCE-NT will be treated as information identified through security researcher activity or incident response that is intended to be disclosed in a rapid fashion and will not be subject to adjudication by the VEP.
 
-Coordinated vulnerability disclosure in VINCE-NT operates in accordance with the Traffic Light Protocol (TLP). Original information that you submit is designated as TLP:AMBER. All other information in VINCE-NT, such as communications or within the platform or documents shared by other parties, is designated as TLP:AMBER+STRICT. Notwithstanding these designations, CISA will share information with other organizations (e.g., case participants, typically suppliers and other coordinators) as needed. Any information published by CISA is typically designated as TLP:CLEAR and may be shared publicly, consistent with the marking regime on the advisory. Any details not included in the public advisory retain their original TLP designations. Do not publish any content directly obtained from VINCE-NT unless it is entirely your own (for example, part of a report you have submitted.) Content includes but is not limited to screenshots, files, and messages. CISA expects all participants to respect embargo periods and public disclosure dates. Violating these rules can limit future participation in cases or lead to account termination.
+Coordinated vulnerability disclosure in VINCE-NT operates in accordance with the [Traffic Light Protocol (TLP)](https://www.cisa.gov/news-events/news/traffic-light-protocol-tlp-definitions-and-usage). Original information that you submit is designated as TLP:AMBER. All other information in VINCE-NT, such as communications or within the platform or documents shared by other parties, is designated as TLP:AMBER+STRICT. Notwithstanding these designations, CISA will share information with other organizations (e.g., case participants, typically suppliers and other coordinators) as needed. Any information published by CISA is typically designated as TLP:CLEAR and may be shared publicly, consistent with the marking regime on the advisory. Any details not included in the public advisory retain their original TLP designations. Do not publish any content directly obtained from VINCE-NT unless it is entirely your own (for example, part of a report you have submitted.) Content includes but is not limited to screenshots, files, and messages. CISA expects all participants to respect embargo periods and public disclosure dates. Violating these rules can limit future participation in cases or lead to account termination.
 
 ## Expected Response Times
 
@@ -33,11 +39,6 @@ CISA’s CVD process strongly encourages affected suppliers to actively engage i
 ## CISA’s Collaboration with Regulators
 
 Regulators may be involved in coordination, or vulnerability details may be shared with regulators in cases where the vulnerable product or impacted entity is under their regulatory purview. If this occurs, CISA will coordinate with the case’s reporters and/or suppliers in advance of the regulator being provided with information. CISA will request permission from suppliers to share specific case details with regulators. In some cases, submission of vulnerability information to VINCE-NT may serve as a component of a broader coordinated vulnerability disclosure program; however, the submission of vulnerability information to VINCE-NT does not, by itself, satisfy an entity’s statutory or regulatory vulnerability disclosure or reporting responsibilities, if any.
-## Vulnerability Information and Coordination Environment - New Technologies (VINCE-NT): Terms and Conditions
-
-As of September 16, 2026
-
-This is a GitHub wiki representation of the [offical PDF version](../blob/main/assets/VINCE-NT_Terms_and_Conditions_v9_FINAL.pdf).
 
 ## Access for Federally Restricted Contacts and Entities
 
@@ -49,6 +50,4 @@ Roles on this platform are designed to support the CVD process. Users may be req
 
 ## Reference for CVD Page
 
-For further details, consult CISA’s Coordinated Vulnerability Disclosure (CVD) page. This page
-provides supplementary guidance and resources. Please refer to it for process updates and
-support materials.
+For further details, consult CISA’s [Coordinated Vulnerability Disclosure (CVD)](https://www.cisa.gov/cvd) page. This page provides supplementary guidance and resources. Please refer to it for process updates and support materials.
