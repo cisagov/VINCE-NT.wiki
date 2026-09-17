@@ -4,9 +4,9 @@
 [all]: All-Users
 [case-nav]: Case-Management#1-navigate-to-a-case
 [case-comms]: Case-Management#2-communicate-in-a-case
+[api]: API
 [reporters]: Reporters
 [suppliers]: Suppliers
-[api]: API
 [t-and-c]: Terms-and-Conditions
 
 # VINCE-NT Documentation
@@ -15,7 +15,7 @@
 * [All Users][all]
   * [Case Navigation][case-nav]
   * [Case Communication][case-comms]
+  * [API][api]
 * [Reporters][reporters]
 * [Suppliers][suppliers]
-* [API][api]
 * [Terms and Conditions][t-and-c]
