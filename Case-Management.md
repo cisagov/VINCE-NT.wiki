@@ -14,7 +14,6 @@ There are multiple ways to find a Case.
 
 If you can't find a Case you expected to, you may need to be added to the Case. Contact the person who invited you to access a Case or see All Users: Read and send messages not associated with a Case. 
 
-
 ## 2. Communicate in a Case 
 
 Most communications take place in Case Threads. All Case Participants are members of the Official Case Thread. Coordinators can create additional Threads with other sets of Case Participants. 
@@ -35,7 +34,7 @@ Most communications take place in Case Threads. All Case Participants are member
 
 5. Select [Submit].
 
-### 2.2 Reply in a thread 
+### 2.2 Reply in a Thread 
 
 1. Navigate to the Message you want to reply to.
 
@@ -47,7 +46,7 @@ Most communications take place in Case Threads. All Case Participants are member
 
 When drafting Messages, you can @mention Case Participants.
 
-### 2.3 Create a thread with the Coordinators
+### 2.3 Create a Thread with the Coordinators
 
 1. Navigate to a Case.
 
@@ -59,7 +58,7 @@ When drafting Messages, you can @mention Case Participants.
 
 ## 3. Communicate outside of a Case
 
-In addition to communicating in a Case, VINCE-NT users can send and receive Messages to the Coordination Team. 
+In addition to communicating within a Case, you can exchange Messages with the Coordination Team, unrelated to a specific Case. 
 
 ### 3.1 Read non-Case Messages
 
@@ -69,7 +68,7 @@ In addition to communicating in a Case, VINCE-NT users can send and receive Mess
 
 3. Read messages in the [Your messages] window or the Thread.
 
-### 3.2 Send a new non-Case Message to the Coordination Team
+### 3.2 Send a non-Case Message to the Coordination Team
 
 1. Select [Inbox] on the left sidebar.
 
