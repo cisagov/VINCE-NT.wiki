@@ -2,7 +2,7 @@
 
 As of September 16, 2026
 
-This is a GitHub wiki representation of the [offical PDF version](../blob/main/assets/VINCE-NT_Terms_and_Conditions_v9_FINAL.pdf).
+This is a GitHub wiki representation of the [offical PDF version](assets/VINCE-NT_Terms_and_Conditions_v9_FINAL.pdf "VINCE-NT Terms and Conditions").
 
 ## Platform Etiquette and Expectations
 
