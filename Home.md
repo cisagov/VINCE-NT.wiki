@@ -1,1 +1,1 @@
-Welcome to the VINCE-NT wiki!
+Start [here](VINCE%E2%80%90NT-Documentation).
