@@ -36,7 +36,7 @@ Create an account through the CISA Registration Portal (which uses Okta as the a
 
 8. Select [VINCE-NT] from the [Application] drop-down menu then select [Next].
 
-9. Optionally enter [Organization] and [Sub-organization] then select [Continue].
+9. Optionally enter [Organization] and [Sub-organization] then select [Continue]. These fields are informational and do not, for example, specify [Supplier Group](Suppliers#2-create-a-supplier-group) names.
 
 10. Enter [First Name], [Last Name], and [VINCE-NT screen name]. This information will be used to identify you in VINCE-NT. You are not required to use your real names. Select [Submit request].
 
