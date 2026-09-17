@@ -4,37 +4,39 @@ Suppliers (often called vendors, developers, maintainers, or manufacturers) are 
 
 See All Users: [Register a new account](All-Users#3-register-a-new-account).
 
-## 2. Join a Supplier Group 
+## 2. Create a Supplier Group 
 
-Option 1: If your organization does not already exist as a Supplier Group within VINCE-NT:
+If your organization does not already have a Supplier Group in VINCE-NT:
 
    1. Navigate to [Inbox].
 
-   2. Send a message to the Coordination Team and request the creation of a Supplier Group.
+   2. [Send a message to the Coordination Team](Case-Management#32-send-a-non-case-message-to-the-coordination-team) and request the creation of a Supplier Group.
 
-   3. The Coordination Team will create a Supplier Group and determine the first Group Administrator.
+   3. The Coordination Team will create a Supplier Group and designate the first Group Administrator. Typically the first verified User to join a Supplier Group becomes a Group Administrator.
 
-Option 2: If your organization already has a Supplier Group within VINCE-NT:
+## 3. Join a Supplier Group
 
-   1. Ask your Supplier Group Administrator to add your email address to the Supplier Group. This can happen before or after registering a new account.
+If your organization already has a Supplier Group in VINCE-NT:
 
-   2. If a new user’s email address has already been added to a Supplier Group, they will be added to the Supplier Group as soon as the new user signs up and logs in using the same email address.
+   1. Ask an existing Supplier Group Administrator to [add your email address to the Supplier Group](#41-my-contacts). This can happen before or after registering a new account.
 
-Option 3: When you first log in, [Dashboard] is selected. You may see Groups you can [Request to join], likely including your organization's Supplier Group.
+   2. If your email address has already been added to a Supplier Group, you will be added to that Supplier Group as soon as you register your account and log in.
+
+When you first log in, [Dashboard] is selected. You may see Groups you can [Request to join], likely including your organization's Supplier Group. If you do not see such a Group, contact the [Coordination Team](Case-Management#32-send-a-non-case-message-to-the-coordination-team).
 
 After an existing user is added to a Supplier Group, the User will be able to see Group information under [My Group] in the left sidebar. 
 
-## 3. Become a Supplier Group Administrator 
+## 4. Become a Supplier Group Administrator 
 
 By default, the first User associated with a new Supplier Group is given administrative privileges for the Group.
 
-To be made a Group Administrator, talk to your current Group Administrator or the Coordination Team.
+To become a Group Administrator, contact a current Group Administrator or the [Coordination Team](Case-Management#32-send-a-non-case-message-to-the-coordination-team).
 
-## 4. Manage Supplier Group 
+## 5. Manage Supplier Group 
 
 Supplier Group Administrators can manage Group membership and Group settings. 
 
-### 4.1 My Contacts
+### 5.1 My Contacts
 
 1. Select [My Group] in the left sidebar. 
 
@@ -76,7 +78,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
       3. To confirm removal select [Delete] in the confirmation dialog. 
 
-### 4.2 Contact Information 
+### 5.2 Contact Information 
 
 1. Select the [Contact Information] tab. 
 
@@ -84,7 +86,7 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 3. Note that [SUPPORT EMAIL ADDRESS] entries are used for Group notifications and cannot be used for user accounts. 
 
-### 4.3 Permissions 
+### 5.3 Permissions 
 
 1. Select the [Permissions] tab. 
 
@@ -98,13 +100,13 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
    3. For each Case, select [READ], [READ/WRITE], or [NO ACCESS]. 
 
-### 4.4 Unverified Users 
+### 5.4 Unverified Users 
 
 1. Select the [Unverified Users] tab. 
 
 2. [Verify] or [Remove] users that are requesting access to your Group. 
 
-### 4.5 API 
+### 5.5 API 
 
 1. Select the [API] tab. 
 
@@ -116,11 +118,11 @@ Supplier Group Administrators can manage Group membership and Group settings.
 
 3. In the [ACTION] column select the appropriate icons to [Remove API Key] or [Refresh API Key]. 
 
-### 4.6 Be notified of new Cases 
+### 5.6 Be notified of new Cases 
 
 An email message will be sent to the address associated with your account. You will also be notified via the bell icon in the top right corner of most screens. 
 
-## 5. Navigate to a Case 
+## 6. Navigate to a Case 
 
 See Case Management: [Navigate to a Case](Case-Management#1-navigate-to-a-case). 
 
@@ -132,31 +134,31 @@ Suppliers can also navigate to a Case from [Components].
 
 3. On the Component Detail screen, select the [Cases] tab.
 
-## 6. Access case attachments
+## 7. Access case attachments
 
 Case attachments are in the [Case Artifacts] section of a case, on the right side of a case screen. 
 
-## 7. Add (upload) file attachment to Case 
+## 8. Add (upload) file attachment to Case 
 
 See Case Management: [Add (upload) file attachment to Case](Case-Management#4-add-upload-file-attachment-to-case).
 
-## 8. Remove file attachment from Case
+## 9. Remove file attachment from Case
 
 See Case Management: [Remove file attachment from Case](Case-Management#5-remove-file-attachment-from-case).
 
-## 9. Communicate in a Case
+## 10. Communicate in a Case
 
 See Case Management: [Communicate in a Case](Case-Management#2-communicate-in-a-case).
 
-## 10. Communicate outside of a Case 
+## 11. Communicate outside of a Case 
 
 See Case Management: [Communicate outside of a Case](Case-Management#3-communicate-outside-of-a-case).
 
-## 11. Manage Components 
+## 12. Manage Components 
 
-Components are arbitrary units of software such as products, projects, packages, operating systems, libraries, repositories. A Supplier Group Administrator you can manage Components. 
+Components are arbitrary units of software such as products, projects, packages, operating systems, libraries, repositories, commits, dates, and probably more. A Supplier Group Administrator you can manage Components. Components are used to specify the status of software versions and ranges. A Component is called a Product in CSAF and CVE terms.
 
-### 11.1 Manage Components 
+### 12.1 Manage Components 
 
 1. Navigate to [Components] the left side bar. 
 
