@@ -2,7 +2,7 @@ This wiki hosts [VINCE-NT](https://vulnerabilities.cisa.gov/) documentation.
 
 ## Roles
 
-This documentation is organized primarily around user roles in VINCE-NT.
+This documentation is organized primarily around user roles in the Vulnerability Information and Coordination Environment - New Technologies (VINCE-NT).
 
  * [All users](All-Users) share basic tasks such as creating and managing user accounts, logging in, navigating, and communicating.
 
