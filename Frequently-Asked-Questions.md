@@ -33,6 +33,21 @@ CISA will process all new vulnerability reports and coordination activities in V
 * Robust Case Metrics: Advanced reporting tracks progress and performance, giving CISA’s CVD team actionable insights to improve coordination.
 * Multi-party Coordination: VINCE-NT supports seamless collaboration among researchers, suppliers, and defenders, accelerating resolution and reducing risk.
 
+## What will happen to active VINCE cases?
+Active VINCE cases will be transitioned over the coming weeks following VINCE-NT go-live on September 17, 2026. Your case coordinator will reach out and convey the transition date within the VINCE case. 
+
+## What will happen to inactive VINCE cases?
+Historical case data will be available for the foreseeable future within VINCE.
+
+## Do I need to create a VINCE-NT account if I previously had a VINCE account? 
+Yes, users will need to make an account in VINCE-NT, as legacy VINCE accounts do not carry over. To access the updated collaboration tools, workflows, and resources provided through VINCE NT, returning users will need to create a new account.
+You can still submit vulnerabilities without an account but creating a VINCE NT login is recommended for anyone who previously used VINCE, because it restores the full functionality, including improved reporting fields, case coordination tools, and access to updated guidance and support under CISA’s oversight.
+
+## Does my VINCE-NT account expire after inactivity? 
+Yes, after 30 days of inactivity, your account will require re-verification, as VINCE-NT uses CISA’S OKTA-based authentication system. This helps ensure that access to sensitive vulnerability coordination information is limited to active, verified users.
+If your account expires, you can simply sign in again and follow the prompts to restore access. If you continue to experience issues, contact the VINCE NT support team for assistance.
+
+
 ## What are some differences between VINCE-NT and VINCE?
 
 VINCE-NT uses slightly different terms than VINCE and other common jargon.
