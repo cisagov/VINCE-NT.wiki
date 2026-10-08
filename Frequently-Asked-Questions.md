@@ -54,9 +54,9 @@ VINCE-NT uses slightly different terms than VINCE and other common jargon.
 
 | VINCE-NT  | VINCE (and other)             |
 | ---       | ---                           |
-| Supplier  | vendor, developer, maintainer |
-| Component | product (CVE, CSAF)           |
-| Reporter  | researcher, finder            |
+| Supplier  | Vendor, Developer, Maintainer |
+| Component | Product (CVE, CSAF)           |
+| Reporter  | Researcher, Finder            |
 
 A more significant difference is that VINCE-NT supports more specific and formal vulnerability status information than [Vendor Information](https://www.kb.cert.org/vuls/help/fieldhelp/#vendorinfo) provided in VINCE-generated [Vulnerability Notes](https://www.kb.cert.org/vuls/). This aligns more closely with [CSAF](https://www.csaf.io/) and the [CVE Record Format](https://www.cve.org/AllResources/CveServices#CveRecordFormat).
 
